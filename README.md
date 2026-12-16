@@ -35,7 +35,7 @@ I'm currently developing my programming skills in HTML, CSS and JavaScript while
 
 ### 🌍 Find Me Online
 
-- **Portfolio:** https://pprince-wed-dev-portifolio.netlify.app/
+- **Portfolio:** https://aminu-nurudeen.netlify.app/
 - **GitHub:** https://github.com/aminunurudeen2008-alt
 
 ### 💡 My Vision
